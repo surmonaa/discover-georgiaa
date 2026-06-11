@@ -42,7 +42,38 @@ nav {
   font-weight: bold;
 }
 
-nav ul {
+.navbar-right-side {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.language-switcher select {
+  background: #ffb703;
+  color: #023047;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.language-switcher select:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 183, 3, 0.4);
+}
+
+.language-switcher select:focus {
+  border-color: #ffb703;
+  box-shadow: 0 0 12px rgba(255, 183, 3, 0.4);
+}
+
+.language-switcher option {
+  background: #023047;
+  color: white;
+}
+
+.navbar-right-side ul {
   display: flex;
   list-style: none;
 }
@@ -116,8 +147,8 @@ nav ul li a {
   transition: 1s ease;
 }
 
-.card:hover{
-    transform: scale(1.1);
+.card:hover {
+    transform: translateY(-8px);
 }
 
 .cards-a {
@@ -212,4 +243,37 @@ footer {
     transform: translateX(0%);
     opacity: 1;
   }
+}
+
+
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .navbar-right-side {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .navbar-right-side ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+  .logo {
+    font-size: 24px;
+    text-align: center;
+  }
+
 }

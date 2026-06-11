@@ -9,28 +9,35 @@
   <body>
     <header>
       <nav>
-        <div class="logo">Discover Georgia</div>
-
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="tours.html">Tours</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <div class="logo" id="logo">Discover Georgia</div>
+          <div class="navbar-right-side">
+            <div class="language-switcher">
+              <select id="languageSelect">
+                <option value="en">Eng</option>
+                <option value="ka">ka</option>
+              </select>
+            </div>
+            <ul>
+              <li><a href="index.html" id="navHome">Home</a></li>
+              <li><a href="about.html" id="navAbout">About</a></li>
+              <li><a href="tours.html" id="navTours">Tours</a></li>
+              <li><a href="contact.html" id="navContact">Contact</a></li>
+            </ul>
       </nav>
     </header>
     <main>
       <section class="container">
-        <h1 class="section-title">About Us</h1>
+<h1 class="section-title" id="aboutTitle">About Us</h1>
 
-        <p>
+
+        <p id="aboutText1">
           Discover Georgia is a tourism company that helps visitors explore the
           most beautiful destinations across Georgia.
         </p>
 
         <br />
 
-        <p>Our mission is to provide unforgettable travel experiences.</p>
+        <p id="aboutText2">Our mission is to provide unforgettable travel experiences.</p>
       </section>
     </main>
 

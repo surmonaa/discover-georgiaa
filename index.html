@@ -17,27 +17,34 @@
     <div class="start-screen">
       <header>
         <nav>
-          <div class="logo">Discover Georgia</div>
-
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="tours.html">Tours</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
+          <div class="logo" id="logo">Discover Georgia</div>
+          <div class="navbar-right-side">
+            <div class="language-switcher">
+              <select id="languageSelect">
+                <option value="en">Eng</option>
+                <option value="ka">ka</option>
+              </select>
+            </div>
+             <ul>
+              <li><a href="index.html" id="navHome">Home</a></li>
+              <li><a href="about.html" id="navAbout">About</a></li>
+              <li><a href="tours.html" id="navTours">Tours</a></li>
+              <li><a href="contact.html" id="navContact">Contact</a></li>
+            </ul>
+          </div>
         </nav>
       </header>
 
       <section class="hero">
         <div class="hero-content">
-          <h1>Explore Georgia</h1>
-          <p>Mountains, Sea and Culture</p>
-          <a href="tours.html" class="btn">View Tours</a>
+<h1 id="heroTitle">Explore Georgia</h1>
+<p id="heroText">Mountains, Sea and Culture</p>
+<a href="tours.html" class="btn" id="heroBtn">View Tours</a>
         </div>
       </section>
     </div>
     <section class="container">
-      <h2 class="section-title">Popular Tours</h2>
+<h2 class="section-title" id="popularTours">Popular Tours</h2>
       <div class="cards">
         <a href="./tours.html" class="cards-a">
           <div class="card">
@@ -71,8 +78,7 @@
     </section>
 
     <section class="container">
-      <h2 class="section-title">Travel Video</h2>
-
+<h2 class="section-title" id="travelVideo">Travel Video</h2>
       <iframe
         width="560"
         height="415"
